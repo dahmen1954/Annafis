@@ -20,7 +20,7 @@ Logiciel **100 % gratuit**, **100 % hors-ligne** (aucun cloud externe, strict re
 > Cliquez simplement sur **Informations complémentaires** → **Exécuter quand même**.
 
 **Empreinte d'authenticité SHA-256 (v2.0.1) :**  
-7AB1584BE4351BA01CCD3356AEEB5F5E9519E85D847F8C9CD61D6F8A431911BA
+52DDB127BDEA9931340C7E6683147BDA4694B24731EEA053EB8164DB98A7D83B 
 
 ---
 
