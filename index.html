@@ -407,9 +407,11 @@
     <div class="alert-box">
       <strong>Information Windows SmartScreen au 1ᵉʳ lancement (normal) :</strong><br>
       Annafis étant un logiciel indépendant gratuit (sans certificat payant), Windows peut afficher <em>« Windows a protégé votre ordinateur »</em>. Cliquez simplement sur <strong>Informations complémentaires</strong> → <strong>Exécuter quand même</strong>.
-      <div class="sha-box">
-        Empreinte officielle SHA-256 (v2.0.1) : 52DDB127BDEA9931340C7E6683147BDA4694B24731EEA053EB8164DB98A7D83B 
-      </div>
+      <div class="sha-box" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+  <span id="sha-val">52DDB127BDEA9931340C7E6683147BDA4694B24731EEA053EB8164DB98A7D83B</span>
+  <button type="button" onclick="navigator.clipboard.writeText(document.getElementById('sha-val').innerText);this.innerText='Copié !';" style="background:#005A5B;color:#fff;border:none;border-radius:4px;padding:4px 10px;cursor:pointer;font-size:12px;">Copier</button>
+</div>
+
     </div>
 
     <section class="slider-section">
@@ -481,6 +483,14 @@
         <h3>Secret médical garanti</h3>
         <p>100 % hors-ligne sur votre réseau local (base SQLite privée, aucun serveur externe). Le poste Assistante n'accède qu'à l'état-civil, jamais aux données cliniques.</p>
       </div>
+   <div class="card">
+  <h3>Sauvegarde &amp; Migration simple</h3>
+  <p>Base de données locale autonome : sauvegardez ou transférez l'intégralité de vos dossiers patients sur clé USB par simple copie de fichier.</p>
+</div>
+<div class="card">
+  <h3>Outils cliniques intégrés</h3>
+  <p>Courbes de croissance OMS (poids, taille, périmètre crânien, tension), aide-mémoire âge osseux et base médicaments personnalisable.</p>
+</div>
     </div>
 
     <h2>Historique des versions (Changelog)</h2>
