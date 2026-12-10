@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Logo_Annafis.png" alt="Logo Annafis" width="140" />
+</p>
+
 # Annafis v2.0.1 — Gestion de Cabinet Médical (Windows)
 
 ![Téléchargements](https://img.shields.io/github/downloads/dahmen1954/Annafis/total?label=T%C3%A9l%C3%A9chargements&color=005A5B&style=for-the-badge)
@@ -46,6 +50,11 @@ Logiciel **100 % gratuit**, **100 % hors-ligne** (aucun cloud externe, strict re
   * **Poste Médecin (Serveur)** : accès complet aux dossiers médicaux et paramètres.
   * **Poste Assistante (Client)** : agenda partagé, salle d'attente en direct, messagerie interne, création/modification état-civil (sans accès aux données médicales) et caisse (si autorisée par le médecin).
 * **Guide d'installation réseau inclus :** `How_To_Install.pdf` s'ouvre automatiquement après l'installation.
+* ## Sauvegarde & Sécurité des données
+
+- **Données 100 % locales :** Toutes vos données patients restent enregistrées uniquement sur votre ordinateur (aucun serveur externe).
+- **Sauvegarde simple :** Copiez régulièrement votre fichier de base de données (ou le dossier de données d'Annafis) sur une clé USB ou un disque externe pour mettre vos dossiers à l'abri en cas de changement d'ordinateur.
+
 
 ---
 
