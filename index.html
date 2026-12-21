@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Annafis v2.0.1 — Logiciel gratuit de gestion de cabinet médical (Windows)</title>
-  <meta name="description" content="Annafis v2.0.1 : logiciel gratuit et 100 % hors-ligne de gestion de cabinet médical pour Windows. Dossiers patients, ordonnances A4/A5, agenda partagé, salle d'attente, messagerie et caisse en réseau local 2 postes.">
-  <meta property="og:title" content="Annafis v2.0.1 — Gestion de Cabinet Médical (Gratuit &amp; Hors-ligne)">
+  <title>Annafis v2.0.2 — Logiciel gratuit de gestion de cabinet médical (Windows)</title>
+  <meta name="description" content="Annafis v2.0.2 : logiciel gratuit et 100 % hors-ligne de gestion de cabinet médical pour Windows. Dossiers patients, ordonnances A4/A5, agenda partagé, salle d'attente, messagerie et caisse en réseau local 2 postes.">
+  <meta property="og:title" content="Annafis v2.0.2 — Gestion de Cabinet Médical (Gratuit &amp; Hors-ligne)">
   <meta property="og:description" content="Conçu par Dr MIMOUN Abderrahmane : dossiers patients, ordonnances A4/A5 et réseau local Médecin / Assistante dans le strict respect du secret médical.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dahmen1954.github.io/Annafis/">
@@ -289,8 +289,6 @@
       font-size: 14px;
       color: var(--muted);
     }
-
-    /* --- Changelog --- */
     .changelog-card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -330,7 +328,6 @@
       color: var(--muted);
     }
     .version-list li + li { margin-top: 4px; }
-
     .philo-card {
       background: var(--mint);
       border: 1px solid var(--mint-border);
@@ -381,7 +378,7 @@
     <div class="container">
       <img class="hero-logo" src="Logo_Annafis.png" alt="Logo Annafis">
       <div class="badge-top">Windows 10 / 11 (64-bit) • 100 % Hors-ligne • Gratuit</div>
-      <h1>ANNAFIS v2.0.1</h1>
+      <h1>ANNAFIS v2.0.2</h1>
       <p class="subtitle">
         Logiciel de gestion de cabinet médical pensé pour la rapidité en consultation, la maîtrise totale des données en local et le travail en binôme Médecin / Assistante.
       </p>
@@ -389,8 +386,8 @@
         <img src="https://img.shields.io/github/downloads/dahmen1954/Annafis/total?label=T%C3%A9l%C3%A9chargements&amp;color=004344&amp;style=for-the-badge" alt="Compteur de téléchargements Annafis">
       </div>
       <div class="cta-group">
-        <a class="btn btn-primary" href="https://github.com/dahmen1954/Annafis/releases/latest/download/Setup_Annafis_v2.0.1.exe">
-          Télécharger Annafis v2.0.1 (.exe)
+        <a class="btn btn-primary" href="https://github.com/dahmen1954/Annafis/releases/latest/download/Setup_Annafis_v2.0.2.exe">
+          Télécharger Annafis v2.0.2 (.exe)
         </a>
         <a class="btn btn-secondary" href="https://github.com/dahmen1954/Annafis/releases/latest/download/How_To_Install.pdf">
           Guide d'installation réseau (PDF)
@@ -407,11 +404,9 @@
     <div class="alert-box">
       <strong>Information Windows SmartScreen au 1ᵉʳ lancement (normal) :</strong><br>
       Annafis étant un logiciel indépendant gratuit (sans certificat payant), Windows peut afficher <em>« Windows a protégé votre ordinateur »</em>. Cliquez simplement sur <strong>Informations complémentaires</strong> → <strong>Exécuter quand même</strong>.
-      <div class="sha-box" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-  <span id="sha-val">52DDB127BDEA9931340C7E6683147BDA4694B24731EEA053EB8164DB98A7D83B</span>
-  <button type="button" onclick="navigator.clipboard.writeText(document.getElementById('sha-val').innerText);this.innerText='Copié !';" style="background:#005A5B;color:#fff;border:none;border-radius:4px;padding:4px 10px;cursor:pointer;font-size:12px;">Copier</button>
-</div>
-
+      <div class="sha-box">
+        Empreinte officielle SHA-256 (v2.0.2) : 94C74418CEE8978A6F1349D7C2DC4524B13014C4CBB1125B1B5F7EFFE1F127FA
+      </div>
     </div>
 
     <section class="slider-section">
@@ -483,27 +478,27 @@
         <h3>Secret médical garanti</h3>
         <p>100 % hors-ligne sur votre réseau local (base SQLite privée, aucun serveur externe). Le poste Assistante n'accède qu'à l'état-civil, jamais aux données cliniques.</p>
       </div>
-   <div class="card">
-  <h3>Sauvegarde &amp; Migration simple</h3>
-  <p>Base de données locale autonome : sauvegardez ou transférez l'intégralité de vos dossiers patients sur clé USB par simple copie de fichier.</p>
-</div>
-<div class="card">
-  <h3>Outils cliniques intégrés</h3>
-  <p>Courbes de croissance OMS (poids, taille, périmètre crânien, tension), aide-mémoire âge osseux et base médicaments personnalisable.</p>
-</div>
     </div>
 
     <h2>Historique des versions (Changelog)</h2>
     <div class="changelog-card">
       <div class="version-item">
         <div class="version-header">
-          <span class="version-tag">Version 2.0.1</span>
+          <span class="version-tag">Version 2.0.2</span>
           <span class="version-badge">Actuelle</span>
+        </div>
+        <ul class="version-list">
+          <li><strong>Historique financier du patient :</strong> ajout des boutons <strong>Modifier</strong> et <strong>Supprimer</strong>.</li>
+          <li><strong>Mise à jour transparente :</strong> installation directe par-dessus la v2.0 / v2.0.1 sans perte de données ni doublon.</li>
+        </ul>
+      </div>
+      <div class="version-item">
+        <div class="version-header">
+          <span class="version-tag">Version 2.0.1</span>
         </div>
         <ul class="version-list">
           <li><strong>Statistiques :</strong> correction du compteur d'ordonnances (prise en compte des prescriptions structurées).</li>
           <li><strong>À propos :</strong> ajout du bouton <em>« Vérifier les mises à jour »</em> (vérification manuelle au clic uniquement — le logiciel reste 100 % hors-ligne).</li>
-          <li><strong>Mise à jour transparente :</strong> installation directe par-dessus la v2.0 sans perte de données ni doublon.</li>
         </ul>
       </div>
       <div class="version-item">
@@ -522,7 +517,7 @@
         Conçu et réalisé par <strong>Dr MIMOUN Abderrahmane</strong> à partir de la pratique quotidienne au cabinet, afin d'offrir aux confrères un outil rapide, fiable, autonome et respectueux du secret médical.
       </p>
       <div class="contact-links">
-        <a href="mailto:mimdahmen@gmail.com?subject=Annafis%20v2.0.1">E-mail : mimdahmen@gmail.com</a>
+        <a href="mailto:mimdahmen@gmail.com?subject=Annafis%20v2.0.2">E-mail : mimdahmen@gmail.com</a>
         <a href="https://wa.me/213780104408" target="_blank" rel="noopener">WhatsApp : +213 780 10 44 08</a>
         <a href="https://github.com/dahmen1954/Annafis/releases" target="_blank" rel="noopener">Page des versions GitHub</a>
       </div>

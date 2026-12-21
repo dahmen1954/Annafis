@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="Logo_Annafis.png" alt="Logo Annafis" width="140" />
-</p>
-
-# Annafis v2.0.1 — Gestion de Cabinet Médical (Windows)
+# Annafis v2.0.2 — Gestion de Cabinet Médical (Windows)
 
 ![Téléchargements](https://img.shields.io/github/downloads/dahmen1954/Annafis/total?label=T%C3%A9l%C3%A9chargements&color=005A5B&style=for-the-badge)
 
@@ -14,17 +10,17 @@ Logiciel **100 % gratuit**, **100 % hors-ligne** (aucun cloud externe, strict re
 
 ---
 
-## Téléchargement officiel (v2.0.1)
+## Téléchargement officiel (v2.0.2)
 
-* 👉 **[Télécharger Setup_Annafis_v2.0.1.exe](https://github.com/dahmen1954/Annafis/releases/latest/download/Setup_Annafis_v2.0.1.exe)**
+* 👉 **[Télécharger Setup_Annafis_v2.0.2.exe](https://github.com/dahmen1954/Annafis/releases/latest/download/Setup_Annafis_v2.0.2.exe)**
 * 📄 **[Guide d'installation réseau (How_To_Install.pdf)](https://github.com/dahmen1954/Annafis/releases/latest/download/How_To_Install.pdf)**
 
 > ⚠️ **Message Windows SmartScreen au 1ᵉʳ lancement (normal) :**  
 > Comme le logiciel est indépendant et gratuit (sans certificat payant), Windows peut afficher *« Windows a protégé votre ordinateur »*.  
 > Cliquez simplement sur **Informations complémentaires** → **Exécuter quand même**.
 
-**Empreinte d'authenticité SHA-256 (v2.0.1) :**  
-52DDB127BDEA9931340C7E6683147BDA4694B24731EEA053EB8164DB98A7D83B 
+**Empreinte d'authenticité SHA-256 (v2.0.2) :**  
+`94C74418CEE8978A6F1349D7C2DC4524B13014C4CBB1125B1B5F7EFFE1F127FA`
 
 ---
 
@@ -50,19 +46,16 @@ Logiciel **100 % gratuit**, **100 % hors-ligne** (aucun cloud externe, strict re
   * **Poste Médecin (Serveur)** : accès complet aux dossiers médicaux et paramètres.
   * **Poste Assistante (Client)** : agenda partagé, salle d'attente en direct, messagerie interne, création/modification état-civil (sans accès aux données médicales) et caisse (si autorisée par le médecin).
 * **Guide d'installation réseau inclus :** `How_To_Install.pdf` s'ouvre automatiquement après l'installation.
-* ## Sauvegarde & Sécurité des données
-
-- **Données 100 % locales :** Toutes vos données patients restent enregistrées uniquement sur votre ordinateur (aucun serveur externe).
-- **Sauvegarde simple :** Copiez régulièrement votre fichier de base de données (ou le dossier de données d'Annafis) sur une clé USB ou un disque externe pour mettre vos dossiers à l'abri en cas de changement d'ordinateur.
-
 
 ---
 
 ## Historique des versions (Changelog)
-* **v2.0.1** *(actuelle)* :
+* **v2.0.2** *(actuelle)* :
+  * **Historique financier du patient :** ajout des boutons **Modifier** et **Supprimer**.
+  * Mise à jour transparente sans perte de données ni doublon depuis la v2.0 / v2.0.1.
+* **v2.0.1** :
   * Correction du compteur d'ordonnances dans les *Statistiques* (prise en compte des prescriptions structurées).
   * Ajout du bouton *« Vérifier les mises à jour »* dans *À propos* (vérification manuelle uniquement — 100 % hors-ligne par défaut).
-  * Mise à jour transparente sans perte de données ni doublon depuis la v2.0.
 * **v2.0** :
   * Mode Réseau local 2 postes, caisse contrôlée, impressions A4/A5 calibrées, licence d'utilisation et guide PDF intégré.
 
