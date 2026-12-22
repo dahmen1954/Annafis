@@ -13,6 +13,7 @@ Logiciel **100 % gratuit**, **100 % hors-ligne** (aucun cloud externe, strict re
 ## Téléchargement officiel (v2.0.2)
 
 * 👉 **[Télécharger Setup_Annafis_v2.0.2.exe](https://github.com/dahmen1954/Annafis/releases/latest/download/Setup_Annafis_v2.0.2.exe)**
+* ☁️ **[Lien miroir de secours (Google Drive)](https://drive.google.com/file/d/1CEMzkGekDLyAc14mVZxnt7saIWiLX3Z1/view?usp=sharing)** *(si le lien GitHub principal est ralenti)*
 * 📄 **[Guide d'installation réseau (How_To_Install.pdf)](https://github.com/dahmen1954/Annafis/releases/latest/download/How_To_Install.pdf)**
 
 > ⚠️ **Message Windows SmartScreen au 1ᵉʳ lancement (normal) :**  
@@ -46,7 +47,7 @@ Logiciel **100 % gratuit**, **100 % hors-ligne** (aucun cloud externe, strict re
   * **Poste Médecin (Serveur)** : accès complet aux dossiers médicaux et paramètres.
   * **Poste Assistante (Client)** : agenda partagé, salle d'attente en direct, messagerie interne, création/modification état-civil (sans accès aux données médicales) et caisse (si autorisée par le médecin).
 * **Guide d'installation réseau inclus :** `How_To_Install.pdf` s'ouvre automatiquement après l'installation.
-* ☁️ **[Lien miroir de secours (Google Drive)](https://drive.google.com/file/d/1CEMzkGekDLyAc14mVZxnt7saIWiLX3Z1/view?usp=sharing)** *(si le lien GitHub principal est ralenti)*
+
 
 ---
 
