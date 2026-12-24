@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dahmen1954.github.io/Annafis/sitemap.xml
